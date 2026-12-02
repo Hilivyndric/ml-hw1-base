@@ -1,0 +1,8 @@
+-r requirements.txt
+seaborn==0.13.2
+ydata-profiling==4.18.4
+setuptools==80.9.0
+ipykernel==7.4.0
+nbformat==5.11.1
+matplotlib-inline==0.1.7
+jupyterlab>=4,<5
